@@ -1,0 +1,27 @@
+{
+  "name": "ケンシュウキロク｜研修の参加記録と学び",
+  "short_name": "ケンシュウキロク",
+  "description": "研修に出たら、心に残ったこと3つと「やってみること」を書くだけ。やってみることは期限つきの一覧に集まり、試したら「どうだったか」まで残せます。受けっぱなしをなくすための記録です。校内で伝えるための1枚プリント、観点や教科での検索、年間の時間",
+  "id": "/kenshuu-kiroku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
